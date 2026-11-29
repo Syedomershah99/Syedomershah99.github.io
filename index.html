@@ -4,7 +4,34 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Syed Omer Shah -- Portfolio</title>
-<meta name="description" content="AI/ML Engineer, Researcher, and Builder. MS in AI at SUNY Buffalo. First-author on arXiv. Open to opportunities." />
+<meta name="description" content="Syed Omer Shah: AI/ML Engineer, Researcher, and Builder. MS Engineering Science, University at Buffalo. First-author oral at IEEE NSS/MIC/RTSD 2026 and first-author arXiv preprint. Open to opportunities." />
+<meta name="author" content="Syed Omer Shah" />
+<link rel="canonical" href="https://syedomershah99.github.io/" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Syed Omer Shah -- Portfolio" />
+<meta property="og:url" content="https://syedomershah99.github.io/" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Syed Omer Shah",
+  "alternateName": ["Omer Shah", "S. O. Shah"],
+  "url": "https://syedomershah99.github.io/",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "University at Buffalo" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University at Buffalo" },
+    { "@type": "CollegeOrUniversity", "name": "Osmania University" }
+  ],
+  "knowsAbout": ["Bayesian optimization", "Machine learning", "SPECT", "Medical imaging", "Multi-modal learning"],
+  "sameAs": [
+    "https://orcid.org/0009-0006-2463-2610",
+    "https://github.com/Syedomershah99",
+    "https://www.linkedin.com/in/syed-omer-shah",
+    "https://huggingface.co/OmerShah",
+    "https://x.com/SyedOmerShah9"
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -385,7 +412,7 @@ function LockScreen({ onUnlock, wallpaper }) {
       <div style={{position:'absolute', top:360, left:12, right:12}}>
         <NotificationCard app="arXiv" title="New paper published" body="MolFM-Lite -- 0.956 AUC. Multi-modal Transformer for molecules."
           delay={600} tint="linear-gradient(135deg,#b8312f,#8a1f1d)"/>
-        <NotificationCard app="Intel" title="Internship offer accepted" body="Intel Corporation -- AI Software Engineer -- Summer 2026"
+        <NotificationCard app="Intel" title="Internship offer accepted" body="Intel Corporation -- Physical Design Graduate Intern -- Summer 2026"
           delay={1200} tint="linear-gradient(135deg,#4a5568,#2d3748)"/>
         <NotificationCard app="AWS" title="Deliver Results Award" body="Recognized at re:Invent 2025"
           delay={1800} tint="linear-gradient(135deg,#d97706,#92400e)"/>
@@ -432,7 +459,7 @@ const APPS = [
 const DOCK = [
   { id:'linkedin', name:'LinkedIn', icon: G.linkedin, tint:['#2a6fb8','#143b66'], href:'https://linkedin.com/in/syed-omer-shah' },
   { id:'github',   name:'GitHub',   icon: G.github,   tint:['#3a3f4a','#1a1d22'], href:'https://github.com/Syedomershah99' },
-  { id:'mail',     name:'Mail',     icon: G.mail,     tint:['#4aa3d4','#1f5f80'], href:'mailto:syedomer@buffalo.edu' },
+  { id:'mail',     name:'Mail',     icon: G.mail,     tint:['#4aa3d4','#1f5f80'], href:'mailto:syedomershah99@gmail.com' },
   { id:'resume-dl',name:'Resume',   icon: G.doc,      tint:['#9aa0aa','#50545c'], app:'resume' },
 ];
 
@@ -520,7 +547,7 @@ function Spotlight({ open, onClose }) {
     {label:'SafeDispatch', hint:'RL -- TD3 Actor-Critic', kind:'info'},
     {label:'AWS re:Invent 2025', hint:'Deliver Results Award', kind:'info'},
     {label:'Buffalo, NY', hint:'Location', kind:'info'},
-    {label:'syedomer@buffalo.edu', hint:'Email', kind:'info'},
+    {label:'syedomershah99@gmail.com', hint:'Email', kind:'info'},
   ];
   const matches = q.trim() ? corpus.filter(c => c.label.toLowerCase().includes(q.toLowerCase())).slice(0,6) : [];
 
@@ -581,7 +608,7 @@ function Spotlight({ open, onClose }) {
               Open to AI/ML research roles, internships, and collaborations.
             </div>
             <div style={{display:'flex', gap:8, justifyContent:'center', flexWrap:'wrap'}}>
-              <a href="mailto:syedomer@buffalo.edu" style={pillLink}>syedomer@buffalo.edu</a>
+              <a href="mailto:syedomershah99@gmail.com" style={pillLink}>syedomershah99@gmail.com</a>
               <a href="https://linkedin.com/in/syed-omer-shah" target="_blank" style={pillLink}>LinkedIn</a>
               <a href="https://github.com/Syedomershah99" target="_blank" style={pillLink}>GitHub</a>
             </div>
@@ -796,22 +823,23 @@ function AboutApp({ onBack }) {
           <p style={{margin:0, fontSize:13.5, lineHeight:1.55, color:'var(--ink)'}}>
             Graduate researcher at the University at Buffalo focused on multi-modal learning, reinforcement learning
             for constrained optimization, and high-performance simulation for scientific computing. First-author on
-            MolFM-Lite and VMatter; seven peer-reviewed publications across arXiv, Springer Nature, and SNMMI.
+            an oral at IEEE NSS/MIC/RTSD 2026 and on the MolFM-Lite arXiv preprint; co-author on two SNMMI 2026 meeting abstracts.
           </p>
         </Card>
         <SectionTitle>Currently</SectionTitle>
         <Card>
-          <Row label="Program" value="MS in Artificial Intelligence"/>
-          <Row label="University" value="SUNY Buffalo"/>
+          <Row label="Program" value="MS Engineering Science"/>
+          <Row label="University" value="University at Buffalo"/>
           <Row label="Focus" value="HPC -- BayesOpt -- Multi-modal ML"/>
-          <Row label="Next" value="Intel -- Summer '26"/>
+          <Row label="Recent" value="Intel internship -- Summer '26"/>
         </Card>
         <SectionTitle>Links</SectionTitle>
         <Card>
-          <LinkRow label="Email"    value="syedomer@buffalo.edu" href="mailto:syedomer@buffalo.edu"/>
+          <LinkRow label="Email"    value="syedomershah99@gmail.com" href="mailto:syedomershah99@gmail.com"/>
           <LinkRow label="LinkedIn" value="in/syed-omer-shah"    href="https://linkedin.com/in/syed-omer-shah"/>
           <LinkRow label="GitHub"   value="Syedomershah99"       href="https://github.com/Syedomershah99"/>
           <LinkRow label="Hugging Face" value="OmerShah"          href="https://huggingface.co/OmerShah"/>
+          <LinkRow label="ORCID" value="0009-0006-2463-2610" href="https://orcid.org/0009-0006-2463-2610"/>
         </Card>
       </Scroller>
     </>
@@ -827,9 +855,9 @@ function EduApp({ onBack }) {
         <Card>
           <div style={{display:'flex', justifyContent:'space-between', alignItems:'baseline', marginBottom:6}}>
             <span className="mono" style={{fontSize:10, color:'var(--accent)', letterSpacing:'0.12em'}}>CURRENT</span>
-            <span className="mono" style={{fontSize:10, color:'var(--ink-faint)'}}>AUG 2025 -- JUN 2027</span>
+            <span className="mono" style={{fontSize:10, color:'var(--ink-faint)'}}>AUG 2025 -- DEC 2026</span>
           </div>
-          <div style={{fontSize:17, fontWeight:500, letterSpacing:'-0.01em', marginBottom:2}}>MS, Artificial Intelligence</div>
+          <div style={{fontSize:17, fontWeight:500, letterSpacing:'-0.01em', marginBottom:2}}>MS, Engineering Science</div>
           <div style={{fontSize:13.5, color:'var(--ink-dim)', marginBottom:10}}>University at Buffalo (SUNY)</div>
           <div style={{fontSize:12.5, color:'var(--ink-dim)', lineHeight:1.5}}>
             Coursework: Deep Learning, Reinforcement Learning, Computer Vision, Machine Learning, Pattern Recognition, Neural Networks.
@@ -896,6 +924,12 @@ function SkillsApp({ onBack }) {
 // --- Experience ---
 const EXP = [
   {
+    role: 'Physical Design Graduate Intern', org: 'Intel',
+    range: 'May 2026 -- Aug 2026',
+    desc: 'Worked on AI-driven optimization for chip-design and EDA workflows at Intel in Santa Clara.',
+    tags: ['Physical Design','EDA','AI']
+  },
+  {
     role: 'Mentor -- Generative AI & LLMs', org: 'DeepLearning.AI',
     range: 'Jan 2025 -- Jan 2026',
     desc: 'Resolved 280+ technical queries across 7 cohorts on the AI/ML forum, debugging neural network implementations, transformer architectures, and deployment pipelines. 92%+ resolution rate.',
@@ -950,12 +984,12 @@ const RESEARCH = [
     title: 'HPC Simulation & Bayesian Optimization',
     org: 'SUNY Research Foundation -- Dr. Yao',
     range: 'Sep 2025 -- present',
-    body: 'Built ray-tracing simulation pipelines on HPC using Python and Slurm. Generated 1,280+ datasets across 80 geometry configurations. Developing Bayesian Optimization for SC-SPECT hardware design using GP surrogates. Two co-authored papers at SNMMI 2026.',
+    body: 'Built ray-tracing simulation pipelines on HPC using Python and Slurm. Generated 1,280+ datasets across 80 geometry configurations. Developing Bayesian Optimization for SC-SPECT hardware design using GP surrogates. First-author oral at IEEE NSS/MIC/RTSD 2026; co-author on two SNMMI 2026 meeting abstracts.',
     tags:['HPC','Slurm','BayesOpt','SPECT']
   },
   {
     title: 'AI-Driven Polymer Discovery',
-    org: 'SUNY Buffalo -- Dr. Sivaraman',
+    org: 'University at Buffalo -- Dr. Sivaraman',
     range: 'Jan 2026 -- present',
     body: 'Benchmarked 27 ML configurations including GNN architectures on 1,077 data points. Built optimization pipelines achieving 93.4% accuracy with 25x speedup via Bayesian Optimization.',
     tags:['GNN','Bayesian Optimization','Materials']
@@ -964,7 +998,7 @@ const RESEARCH = [
     title: 'Robotics & Embedded Vision',
     org: 'R&D Cell -- Osmania University',
     range: 'Dec 2021 -- Jul 2025',
-    body: 'Led Mars Rover replica with URDF-based robot modeling and AI-powered crop monitoring. Built real-time perception pipeline with sensor fusion. Developed VMatter IoT patient monitoring system (Oral at ICMLDSSIA-2025, Springer Nature).',
+    body: 'Led Mars Rover replica with URDF-based robot modeling and AI-powered crop monitoring. Built real-time perception pipeline with sensor fusion. Developed VMatter IoT patient monitoring system (oral presentation at ICMLDSSIA-2025).',
     tags:['Perception','YOLO','IoT','Sensor Fusion']
   }
 ];
@@ -1010,9 +1044,9 @@ function ResearchApp({ onBack }) {
 // --- Projects ---
 const PROJECTS = [
   { name:'SafeDispatch', tag:'Reinforcement Learning', blurb:'TD3 actor-critic for safety-constrained economic dispatch on IEEE 4-bus network. Within 3% cost optimality with zero constraint violations.', stack:['PyTorch','TD3','DC Power Flow'], accent:['#4a7cff','#1f3a88'], preview:'rl' },
-  { name:'MolFM-Lite', tag:'Multi-modal -- arXiv 2026', blurb:'Multi-modal Transformer fusing GNN (2D graph) and 3D conformer representations via cross-attention. 0.956 AUC on MoleculeNet. Open-sourced on GitHub.', stack:['Transformer','GNN','Cross-Attention'], accent:['#8b6bf0','#3e2d79'], preview:'mol' },
+  { name:'MolFM-Lite', tag:'Multi-modal -- arXiv 2026', blurb:'Multi-modal Transformer fusing GNN (2D graph) and 3D conformer representations via cross-attention. 0.956 ROC-AUC on BBBP (MoleculeNet). Open-sourced on GitHub.', stack:['Transformer','GNN','Cross-Attention'], accent:['#8b6bf0','#3e2d79'], preview:'mol' },
   { name:'FabViz', tag:'Semiconductor Analytics', blurb:'Full-stack analytics dashboard for semiconductor fab data (1,567 wafers, 590 sensors). ML-based yield classification, SPC control charts, and process drift detection.', stack:['ML','SPC','Streamlit'], accent:['#3bb5a0','#18544a'], preview:'spc' },
-  { name:'Rover Vision', tag:'Real-time Perception', blurb:'Real-time perception pipeline with VLM-based self-supervised feature extraction. Fine-tuned YOLOv11n for crop/pest/disease detection. Won APJ Abdul Kalam Innovation Award.', stack:['YOLOv11n','SSL','VLM'], accent:['#e07a3c','#6e3a1b'], preview:'vision' },
+  { name:'Rover Vision', tag:'Real-time Perception', blurb:'Real-time perception pipeline with VLM-based self-supervised feature extraction. Fine-tuned YOLOv11n for crop/pest/disease detection. Placed 2nd in the APJ Abdul Kalam Innovation Award 2025.', stack:['YOLOv11n','SSL','VLM'], accent:['#e07a3c','#6e3a1b'], preview:'vision' },
   { name:'SCAI', tag:'EdTech -- 1st / 300', blurb:'AI educational co-pilot with 5 modules: content generation, course discovery, document Q&A, image analysis, and practice tests. Won Next InTech Ideathon.', stack:['LLM','RAG','Streamlit'], accent:['#e8b54a','#7a5916'], preview:'edu' },
 ];
 
@@ -1125,13 +1159,12 @@ function ProjectsApp({ onBack }) {
 
 // --- Publications ---
 const PUBS = [
-  { title:'MolFM-Lite: Multi-Modal Molecular Property Prediction', venue:'arXiv', year:'2026', role:'First author', tint:'#8b6bf0' },
-  { title:'VMatter: AI-Enabled IoT-Based Patient Monitoring', venue:'ICMLDSSIA (Springer Nature) -- Oral', year:'2025', role:'First author', tint:'#3bb5a0' },
-  { title:'Quantitative Framework for Optimizing Multi-Pinhole SPECT Design', venue:'SNMMI -- Oral', year:'2026', role:'Co-author', tint:'#4a7cff' },
-  { title:'Quantifying Multiplexing-Induced Ghost Artifact in SPECT', venue:'SNMMI -- Poster', year:'2026', role:'Co-author', tint:'#4a7cff' },
-  { title:'Declining ICU Mortality of COVID-19', venue:'J. Clinical Medicine Research', year:'2021', role:'Co-author', tint:'#9ea3ad' },
-  { title:'Securing IoT Networks: Blockchain-Driven Approach', venue:'Published', year:'2024', role:'Author', tint:'#e07a3c' },
-  { title:'CVE Semantic: Vulnerability Patterns via Semantic Analysis', venue:'Published', year:'2024', role:'Author', tint:'#e07a3c' },
+  { title:'Multi-Objective Bayesian Optimization of Self-Collimating SPECT System Design Using Quantitative Imaging Metrics', venue:'IEEE NSS/MIC/RTSD -- Oral #3200', year:'2026', role:'First author', tint:'#4a7cff' },
+  { title:'MolFM-Lite: Multi-Modal Molecular Property Prediction', venue:'arXiv preprint 2602.22405', year:'2026', role:'First author', tint:'#8b6bf0' },
+  { title:'A Quantitative Framework for Optimizing Multi-Pinhole and Self-Collimating SPECT Design', venue:'J Nucl Med 67 (S1) -- SNMMI abstract, oral', year:'2026', role:'Co-author', tint:'#4a7cff' },
+  { title:'Quantifying Multiplexing-Induced Ghost Artifact via a Projection Sampling Similarity Index in SPECT', venue:'J Nucl Med 67 (S1) -- SNMMI abstract, poster', year:'2026', role:'Co-author', tint:'#4a7cff' },
+  { title:'CVE Semantic: Learning Logic Vulnerability Patterns through Semantic Analysis of CVE Fix Differentials', venue:'TechRxiv preprint', year:'2026', role:'First author', tint:'#e07a3c' },
+  { title:'Securing IoT Networks: A Blockchain-Driven Approach to Decentralized Communication', venue:'IJIREEICE 13 (2)', year:'2025', role:'Co-author', tint:'#e07a3c' },
 ];
 
 function PubsApp({ onBack }) {
@@ -1164,11 +1197,12 @@ function PubsApp({ onBack }) {
 
 // --- Awards ---
 const AWARDS = [
-  { name: 'Deliver Results Award', org: 'AWS -- re:Invent 2025', icon: '\u25C6' },
-  { name: 'APJ Abdul Kalam Innovation Award', org: 'National -- 2nd Place', icon: '\u25C6' },
+  { name: 'Anthropic AI for Science Award', org: '$25,000 in Claude credits -- 2026', icon: '\u25C6' },
+  { name: 'Deliver Results Award', org: 'AWS APJC Community Leaders Awards -- re:Invent 2025', icon: '\u25C6' },
+  { name: 'APJ Abdul Kalam Innovation Award 2025', org: 'Muffakham Jah College of Engg. & Tech. -- 2nd Place', icon: '\u25C6' },
   { name: 'Next InTech -- 1st / 300', org: 'GradRight + Lehigh University', icon: '\u2605' },
-  { name: 'HackZ -- 1st / 350', org: 'Osmania TBI + Edwisely', icon: '\u2605' },
-  { name: 'Hack-the-Verse -- 1st / 550+', org: 'CMR National Hackathon', icon: '\u2605' },
+  { name: 'HackZ -- Winner', org: 'Osmania TBI + Edwisely', icon: '\u2605' },
+  { name: 'Hack-the-Verse -- 1st Prize, Edtech', org: 'CMR Technical Campus + CodeOholics', icon: '\u2605' },
 ];
 
 function AwardsApp({ onBack }) {
@@ -1203,6 +1237,8 @@ function AwardsApp({ onBack }) {
 
 // --- Talks ---
 const TALKS = [
+  { name: 'IEEE NSS/MIC/RTSD 2026', audience: 'Granada, Spain -- First-author oral', topic: 'Bayesian Optimization for SC-SPECT Design' },
+  { name: 'ICMLDSSIA-2025', audience: 'Bundelkhand University -- Oral', topic: 'VMatter: IoT Patient Monitoring' },
   { name: 'Amarathon Geek Talk', audience: 'Amazon User Group -- China', topic: 'Applied LLM Systems' },
   { name: 'POCKET', audience: 'SNIST -- 2-Day Event', topic: 'Web Sockets using Python' },
   { name: 'AI Verse', audience: 'LIET -- Community', topic: 'Streamlit for AI' },
@@ -1281,7 +1317,7 @@ function ContactApp({ onBack }) {
           <div style={{fontSize:12.5, color:'var(--ink-dim)', marginTop:6}}>Usually reply within a day.</div>
         </Card>
         <Card>
-          <ContactRow icon={<G.mail size={18} stroke={1.7}/>} label="Email" value="syedomer@buffalo.edu" href="mailto:syedomer@buffalo.edu"/>
+          <ContactRow icon={<G.mail size={18} stroke={1.7}/>} label="Email" value="syedomershah99@gmail.com" href="mailto:syedomershah99@gmail.com"/>
           <ContactRow icon={<G.contact size={18} stroke={1.7}/>} label="Phone" value="(716) 290-9800" href="tel:+17162909800"/>
           <ContactRow icon={<G.linkedin size={18} stroke={1.7}/>} label="LinkedIn" value="in/syed-omer-shah" href="https://linkedin.com/in/syed-omer-shah"/>
           <ContactRow icon={<G.github size={18} stroke={1.7}/>} label="GitHub" value="Syedomershah99" href="https://github.com/Syedomershah99"/>
@@ -1318,7 +1354,7 @@ function ResumeApp({ onBack }) {
             </div>
           ))}
         </div>
-        <a href="mailto:syedomer@buffalo.edu?subject=Resume%20Request" style={{
+        <a href="mailto:syedomershah99@gmail.com?subject=Resume%20Request" style={{
           display:'block', width:'100%', padding:'14px', borderRadius: 14,
           background:'var(--accent)', color:'#06121f', border:'none',
           fontSize: 14.5, fontWeight: 600, letterSpacing:'-0.01em',
@@ -1327,7 +1363,7 @@ function ResumeApp({ onBack }) {
           Request Resume &darr;
         </a>
         <div style={{textAlign:'center', fontSize:11, color:'var(--ink-faint)', marginTop:10}}>
-          Updated April 2026
+          Updated November 2026
         </div>
       </Scroller>
     </>
